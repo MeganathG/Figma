@@ -309,7 +309,7 @@ style.css
 ```
 
 ## OUTPUT:
-c:\Users\acer\AppData\Local\Packages\MicrosoftWindows.Client.Core_cw5n1h2txyewy\TempState\ScreenClip\{B4A883C2-18DC-47FB-A992-E17A9519D04E}.png
+![alt text]({7631DB6A-74B8-4F54-A655-E051EDCEB3A5}.png)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
